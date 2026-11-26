@@ -1,4 +1,4 @@
-# Hi, I'm [Your Name] 👋
+# Hi, I'm Dzaky 👋
 
 Welcome to my GitHub profile! 🚀
 
