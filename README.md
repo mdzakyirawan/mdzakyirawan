@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm [Your Name] 👋
 
-<!--
-**mdzakyirawan/mdzakyirawan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! 🚀
 
-Here are some ideas to get you started:
+## 📌 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in technology
+- 🔭 Enjoy exploring new things
+- 🤝 Open to collaboration and discussion
+- 📍 Based in **Samarinda, Indonesia**
+
+## 📫 Contact
+
+- 📧 Email: mdzakyirawan@gmail.com
+- 💼 LinkedIn: [Muhammad Dzaky Irawan](https://www.linkedin.com/in/dzakyirawan/)
+
+---
+
+⭐ Thanks for stopping by!
